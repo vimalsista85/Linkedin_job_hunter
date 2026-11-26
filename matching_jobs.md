@@ -1,4 +1,4 @@
-# Pega Job Search Results (2026-11-25)
+# Pega Job Search Results (2026-11-26)
 
 **Jobs Meeting Criteria:** 30
 
@@ -53,7 +53,7 @@
 > **Analyst Reasoning:** Pega keywords found.
 
 ### 13. [Job Post](https://www.linkedin.com/jobs/view/snowflake-qlik-developer-at-odyssey-information-services-4486086675)
-> **Company:** Not Found | **Location:** united states | **Salary:** $135,175.04 - $168,968.80
+> **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
 ### 14. [Job Post](https://www.linkedin.com/jobs/view/data-engineer-at-colgate-palmolive-4491451037)
@@ -89,7 +89,7 @@
 > **Analyst Reasoning:** Pega keywords found.
 
 ### 22. [Job Post](https://www.linkedin.com/jobs/view/snowflake-technology-architect-at-veridian-tech-solutions-inc-4492805287)
-> **Company:** Not Found | **Location:** united states | **Salary:** $138,000 - $181,125
+> **Company:** Not Found | **Location:** united states | **Salary:** $172,200 - $236,900
 > **Analyst Reasoning:** Pega keywords found.
 
 ### 23. [Job Post](https://www.linkedin.com/jobs/view/senior-data-engineer-at-chorus-innovations-4492199549)
