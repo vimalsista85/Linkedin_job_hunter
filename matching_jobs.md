@@ -1,11 +1,11 @@
-# Pega Job Search Results (2026-12-04)
+# Pega Job Search Results (2026-12-08)
 
 **Jobs Meeting Criteria:** 30
 
 ## ✅ Approved Jobs (Correct Location)
 
-### 1. [Job Post](https://www.linkedin.com/jobs/view/data-engineer-at-charles-schwab-4493839341)
-> **Company:** Not Found | **Location:** united states | **Salary:** $48.08
+### 1. [Job Post](https://www.linkedin.com/jobs/view/data-engineer-at-united-states-senate-federal-credit-union-4496570778)
+> **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
 ### 2. [Job Post](https://www.linkedin.com/jobs/view/snowflake-data-engineer-at-deloitte-4488717488)
