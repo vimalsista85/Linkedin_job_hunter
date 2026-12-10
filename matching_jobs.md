@@ -1,4 +1,4 @@
-# Pega Job Search Results (2026-12-09)
+# Pega Job Search Results (2026-12-10)
 
 **Jobs Meeting Criteria:** 30
 
@@ -29,7 +29,7 @@
 > **Analyst Reasoning:** Pega keywords found.
 
 ### 7. [Job Post](https://www.linkedin.com/jobs/view/snowflake-qlik-developer-at-odyssey-information-services-4496613648)
-> **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
+> **Company:** Not Found | **Location:** united states | **Salary:** $90,000 - $105,000
 > **Analyst Reasoning:** Pega keywords found.
 
 ### 8. [Job Post](https://www.linkedin.com/jobs/view/data-architect-at-adt-4497842590)
