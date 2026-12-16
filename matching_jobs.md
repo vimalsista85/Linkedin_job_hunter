@@ -52,75 +52,75 @@
 > **Company:** Manager | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
-### 13. [Job Post](https://www.linkedin.com/jobs/view/lead-data-engineer-at-mizuho-4491003244)
+### 13. [Job Post](https://www.linkedin.com/jobs/view/senior-data-engineer-at-scp-health-4497355788)
 > **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
-### 14. [Job Post](https://www.linkedin.com/jobs/view/director-data-engineering-salesforce-health-insights-at-salesforce-4499434751)
+### 14. [Job Post](https://www.linkedin.com/jobs/view/lead-data-engineer-at-mizuho-4491003244)
 > **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
-### 15. [Job Post](https://www.linkedin.com/jobs/view/senior-data-engineer-at-fictiv-4482836434)
+### 15. [Job Post](https://www.linkedin.com/jobs/view/director-data-engineering-salesforce-health-insights-at-salesforce-4499434751)
 > **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
-### 16. [Job Post](https://www.linkedin.com/jobs/view/data-engineer-4-at-capital-one-4500016017)
+### 16. [Job Post](https://www.linkedin.com/jobs/view/senior-data-engineer-at-fictiv-4482836434)
 > **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
-### 17. [Job Post](https://www.linkedin.com/jobs/view/staff-data-analytics-engineer-at-legalzoom-4464668420)
+### 17. [Job Post](https://www.linkedin.com/jobs/view/data-engineer-4-at-capital-one-4500016017)
 > **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
-### 18. [Job Post](https://www.linkedin.com/jobs/view/engineer-data-integration-at-tata-consultancy-services-4453756031)
+### 18. [Job Post](https://www.linkedin.com/jobs/view/staff-data-analytics-engineer-at-legalzoom-4464668420)
+> **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
+> **Analyst Reasoning:** Pega keywords found.
+
+### 19. [Job Post](https://www.linkedin.com/jobs/view/engineer-data-integration-at-tata-consultancy-services-4453756031)
 > **Company:** Not Found | **Location:** united states | **Salary:** $64,000-$85,000
 > **Analyst Reasoning:** Pega keywords found.
 
-### 19. [Job Post](https://www.linkedin.com/jobs/view/staff-data-analytics-engineer-at-legalzoom-4464682153)
+### 20. [Job Post](https://www.linkedin.com/jobs/view/staff-data-analytics-engineer-at-legalzoom-4464682153)
 > **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
-### 20. [Job Post](https://www.linkedin.com/jobs/view/senior-data-engineer-at-plaid-4491029072)
+### 21. [Job Post](https://www.linkedin.com/jobs/view/senior-data-engineer-at-plaid-4491029072)
 > **Company:** Not Found | **Location:** united states | **Salary:** $190,800.00
 > **Analyst Reasoning:** Pega keywords found.
 
-### 21. [Job Post](https://www.linkedin.com/jobs/view/senior-data-engineer-at-pacific-life-4489961699)
+### 22. [Job Post](https://www.linkedin.com/jobs/view/senior-data-engineer-at-pacific-life-4489961699)
 > **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
-### 22. [Job Post](https://www.linkedin.com/jobs/view/staff-data-engineer-at-appfolio-4482425686)
+### 23. [Job Post](https://www.linkedin.com/jobs/view/staff-data-engineer-at-appfolio-4482425686)
 > **Company:** Not Found | **Location:** united states | **Salary:** $152,000.00
 > **Analyst Reasoning:** Pega keywords found.
 
-### 23. [Job Post](https://www.linkedin.com/jobs/view/lead-data-engineer-enterprise-platforms-at-raymond-james-4488993536)
+### 24. [Job Post](https://www.linkedin.com/jobs/view/lead-data-engineer-enterprise-platforms-at-raymond-james-4488993536)
 > **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
-### 24. [Job Post](https://www.linkedin.com/jobs/view/lead-software-engineer-oracle-pl-sql-at-jpmorganchase-4498131974)
+### 25. [Job Post](https://www.linkedin.com/jobs/view/lead-software-engineer-oracle-pl-sql-at-jpmorganchase-4498131974)
 > **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
-### 25. [Job Post](https://www.linkedin.com/jobs/view/principal-data-engineer-at-fidelity-investments-4501038445)
+### 26. [Job Post](https://www.linkedin.com/jobs/view/principal-data-engineer-at-fidelity-investments-4501038445)
 > **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
-### 26. [Job Post](https://www.linkedin.com/jobs/view/senior-data-engineer-at-kemper-4483712275)
+### 27. [Job Post](https://www.linkedin.com/jobs/view/senior-data-engineer-at-kemper-4483712275)
 > **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
-### 27. [Job Post](https://www.linkedin.com/jobs/view/principal-data-architect-at-proag-4499776291)
+### 28. [Job Post](https://www.linkedin.com/jobs/view/principal-data-architect-at-proag-4499776291)
 > **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
-### 28. [Job Post](https://www.linkedin.com/jobs/view/principal-analytics-engineer-at-harness-4498788756)
+### 29. [Job Post](https://www.linkedin.com/jobs/view/principal-analytics-engineer-at-harness-4498788756)
 > **Company:** Not Found | **Location:** united states | **Salary:** $3
 > **Analyst Reasoning:** Pega keywords found.
 
-### 29. [Job Post](https://www.linkedin.com/jobs/view/senior-advisor-snowflake-development-at-orgill-4458793268)
-> **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
-> **Analyst Reasoning:** Pega keywords found.
-
-### 30. [Job Post](https://www.linkedin.com/jobs/view/snowflake-qlik-developer-at-odyssey-information-services-4496613648)
+### 30. [Job Post](https://www.linkedin.com/jobs/view/senior-advisor-snowflake-development-at-orgill-4458793268)
 > **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
