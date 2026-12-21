@@ -1,245 +1,5 @@
 [
     {
-        "url": "https://www.linkedin.com/jobs/view/principal-data-engineer-at-fidelity-investments-4501038445",
-        "title": "Principal, Data Engineer",
-        "date_found": "2026-12-11"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/data-architect-technology-architecture-at-publix-super-markets-4494610882",
-        "title": "Data Architect - Technology Architecture",
-        "date_found": "2026-12-11"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/senior-data-engineer-at-kemper-4483712275",
-        "title": "Senior Data Engineer",
-        "date_found": "2026-12-11"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/principal-data-architect-at-proag-4499776291",
-        "title": "Principal Data Architect",
-        "date_found": "2026-12-11"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/principal-analytics-engineer-at-harness-4498788756",
-        "title": "Principal Analytics Engineer",
-        "date_found": "2026-12-11"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/senior-advisor-snowflake-development-at-orgill-4458793268",
-        "title": "Senior Advisor Snowflake Development",
-        "date_found": "2026-12-11"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/snowflake-qlik-developer-at-odyssey-information-services-4496613648",
-        "title": "Snowflake / Qlik Developer",
-        "date_found": "2026-12-11"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/senior-manager-data-engineering-at-charles-schwab-4498760557",
-        "title": "Senior Manager, Data Engineering",
-        "date_found": "2026-12-11"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/senior-manager-data-engineering-at-charles-schwab-4498749903",
-        "title": "Senior Manager, Data Engineering",
-        "date_found": "2026-12-11"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/data-engineer-iii-at-zinnia-4491458176",
-        "title": "Data Engineer III",
-        "date_found": "2026-12-11"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/data-engineer-at-colgate-palmolive-4491451037",
-        "title": "Data Engineer",
-        "date_found": "2026-12-11"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/data-architect-at-paychex-4491311434",
-        "title": "Data Architect",
-        "date_found": "2026-12-11"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/data-engineer-5-at-capital-one-4491797771",
-        "title": "Data Engineer 5",
-        "date_found": "2026-12-11"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/data-architect-at-paychex-4491308688",
-        "title": "Data Architect",
-        "date_found": "2026-12-11"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/data-engineer-5-at-capital-one-4476315076",
-        "title": "Data Engineer 5",
-        "date_found": "2026-12-11"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/service-delivery-center-data-engineer-manager-at-ey-4474063875",
-        "title": "Service Delivery Center, Data Engineer - Manager",
-        "date_found": "2026-12-11"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/data-engineer-at-atlantic-partners-corporation-4500888126",
-        "title": "Data Engineer",
-        "date_found": "2026-12-11"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/senior-data-engineering-manager-at-okta-4498783942",
-        "title": "Senior Data Engineering Manager",
-        "date_found": "2026-12-11"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/database-administrator-etl-data-integration-engineer-at-texas-health-and-human-services-4501064121",
-        "title": "Database Administrator / ETL & Data Integration Engineer",
-        "date_found": "2026-12-11"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/data-engineer-at-chg-healthcare-4498559794",
-        "title": "Data Engineer",
-        "date_found": "2026-12-11"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/lead-data-engineer-snowflake-at-randstad-digital-torc-4498790463",
-        "title": "Lead Data Engineer (Snowflake)",
-        "date_found": "2026-12-11"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/vice-president-senior-data-platform-architect-at-castleton-commodities-international-4498751763",
-        "title": "Vice President, Senior Data Platform Architect",
-        "date_found": "2026-12-11"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/senior-data-engineering-manager-at-okta-4498782941",
-        "title": "Senior Data Engineering Manager",
-        "date_found": "2026-12-11"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/senior-data-engineer-snowflake-salesforce-at-cai-4499620609",
-        "title": "Senior Data Engineer (Snowflake, Salesforce)",
-        "date_found": "2026-12-11"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/lead-snowflake-data-engineer-at-experient-4473392724",
-        "title": "Lead Snowflake Data Engineer",
-        "date_found": "2026-12-11"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/data-engineer-at-blutic-4499280332",
-        "title": "Data Engineer",
-        "date_found": "2026-12-11"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/staff-data-analytics-engineer-at-legalzoom-4464678278",
-        "title": "Staff Data Analytics Engineer",
-        "date_found": "2026-12-11"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/lead-data-engineer-at-dave-4498641781",
-        "title": "Lead Data Engineer",
-        "date_found": "2026-12-11"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/architect-enterprise-data-platform-at-medallia-4499816004",
-        "title": "Architect, Enterprise Data Platform",
-        "date_found": "2026-12-11"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/principal-cloud-data-architect-at-lseg-4446455001",
-        "title": "Principal - Cloud Data Architect",
-        "date_found": "2026-12-11"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/director-of-data-engineering-at-mimecast-4501511323",
-        "title": "Director of Data Engineering",
-        "date_found": "2026-12-12"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/vice-president-data-management-engineer-at-bny-4459089561",
-        "title": "Vice President, Data Management Engineer",
-        "date_found": "2026-12-12"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/data-engineer-sr-%E2%80%93-home-lending-data-delivery-columbus-oh-at-huntington-national-bank-4468280902",
-        "title": "Data Engineer Sr \u2013 Home Lending Data Delivery - Columbus, OH",
-        "date_found": "2026-12-12"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/data-engineer-data-engineer-iii-at-deloitte-4477639529",
-        "title": "Data Engineer - Data Engineer III",
-        "date_found": "2026-12-12"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/data-engineer-at-fidelity-investments-4496839196",
-        "title": "Data Engineer",
-        "date_found": "2026-12-12"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/principal-snowflake-architect-at-oscar-4499161844",
-        "title": "Principal Snowflake Architect",
-        "date_found": "2026-12-12"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/senior-snowflake-architect-at-orgill-4458793268",
-        "title": "Senior Snowflake Architect",
-        "date_found": "2026-12-12"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/senior-team-manager-data-engineering-at-charles-schwab-4498760557",
-        "title": "Senior Team Manager, Data Engineering",
-        "date_found": "2026-12-12"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/avp-snowflake-db-engineer-at-lpl-financial-4501517970",
-        "title": "AVP, Snowflake DB Engineer",
-        "date_found": "2026-12-12"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/avp-snowflake-db-engineer-at-lpl-financial-4501539104",
-        "title": "AVP, Snowflake DB Engineer",
-        "date_found": "2026-12-12"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/data-engineer-iii-python-sql-snowflake-at-jpmorganchase-4492409840",
-        "title": "Data Engineer III-Python/SQL/Snowflake",
-        "date_found": "2026-12-12"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/senior-data-engineer-etl-elt-remote-nc-az-tx-fl-at-first-citizens-bank-4466657056",
-        "title": "Senior Data Engineer - ETL/ELT (Remote - NC, AZ, TX, FL)",
-        "date_found": "2026-12-12"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/lead-data-engineer-python-sql-snowflake-at-jpmorganchase-4492421413",
-        "title": "Lead Data Engineer-Python/SQL/Snowflake",
-        "date_found": "2026-12-12"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/data-engineer-ii-at-deloitte-4475770069",
-        "title": "Data Engineer II",
-        "date_found": "2026-12-12"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/data-observability-engineer-at-sherwin-williams-4490382321",
-        "title": "Data Observability Engineer",
-        "date_found": "2026-12-12"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/data-analyst-at-evlo-ai-4500188366",
-        "title": "Data Analyst",
-        "date_found": "2026-12-12"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/fso-sdc-iam-engineer-data-senior-analyst-at-ey-4498786611",
-        "title": "FSO SDC - IAM Engineer - Data - Senior Analyst",
-        "date_found": "2026-12-12"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/data-engineer-at-elara-caring-4499519238",
-        "title": "Data Engineer",
-        "date_found": "2026-12-12"
-    },
-    {
         "url": "https://www.linkedin.com/jobs/view/senior-data-engineer-pl-sql-at-fidelity-investments-4492213094",
         "title": "Senior Data Engineer - PL/SQL",
         "date_found": "2026-12-15"
@@ -448,5 +208,205 @@
         "url": "https://www.linkedin.com/jobs/view/lead-data-engineer-at-global-payments-inc-4494410690",
         "title": "Lead Data Engineer",
         "date_found": "2026-12-17"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/data-architect-technology-architecture-at-publix-super-markets-4494610882",
+        "title": "Data Architect - Technology Architecture",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/data-engineer-ii-snowflake-dbt-aws-at-travelers-4452342521",
+        "title": "Data Engineer II - Snowflake, dbt, AWS",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/senior-data-engineer-at-safelite-4480540326",
+        "title": "Senior Data Engineer",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/data-engineer-at-plaid-4504143190",
+        "title": "Data Engineer",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/sr-staff-data-engineer-remote-eligible-at-capital-one-4504354792",
+        "title": "Sr. Staff Data Engineer (Remote -Eligible)",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/senior-data-engineer-at-plaid-4462760959",
+        "title": "Senior Data Engineer",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/sr-lead-sw-full-stack-eng-at-northern-trust-4477023491",
+        "title": "Sr Lead, SW Full Stack Eng",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/analytics-engineer-at-smart-circle-international-4488431726",
+        "title": "Analytics Engineer",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/data-engineering-leader-workforce-benefits-at-pacific-life-4487781334",
+        "title": "Data Engineering Leader, Workforce Benefits",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/manager-of-data-engineering-at-safelite-4480546002",
+        "title": "Manager of Data Engineering",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/data-engineering-leader-workforce-benefits-at-pacific-life-4487772673",
+        "title": "Data Engineering Leader, Workforce Benefits",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/sr-staff-data-engineer-remote-eligible-at-capital-one-4504356671",
+        "title": "Sr. Staff Data Engineer (Remote -Eligible)",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/senior-data-engineer-at-chubb-4502568912",
+        "title": "Senior Data Engineer",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/lead-analytics-engineer-databricks-specialist-at-jpmorganchase-4472268277",
+        "title": "Lead Analytics Engineer - Databricks Specialist",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/senior-data-engineer-sunnyvale-at-walmart-global-tech-4485554772",
+        "title": "Senior, Data Engineer | Sunnyvale",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/senior-data-engineer-at-huxley-4504115111",
+        "title": "Senior Data Engineer",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/lead-data-engineer-at-alo-4488058959",
+        "title": "Lead Data Engineer",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/data-engineer-marketing-technology-at-foxit-4479894184",
+        "title": "Data Engineer-Marketing Technology",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/pl-sql-developer-at-gac-solutions-4502474947",
+        "title": "PL/SQL Developer",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/data-engineer-at-atlantic-partners-corporation-4500888126",
+        "title": "Data Engineer",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/senior-manager-data-analytics-and-insights-at-fidelity-investments-4487209315",
+        "title": "Senior Manager, Data Analytics and Insights",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/senior-developer-at-ice-4462715256",
+        "title": "Senior Developer",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/director-architect-principal-analytics-at-charles-schwab-4500735931",
+        "title": "Director, Architect Principal - Analytics",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/senior-data-architect-at-coastal-4503798116",
+        "title": "Senior Data Architect",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/data-engineering-manager-at-icw-group-4503282458",
+        "title": "Data Engineering Manager",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/snowflake-data-engineer-data-warehouse-programmer-analyst-at-caloptima-4495217475",
+        "title": "Snowflake Data Engineer (Data Warehouse Programmer-Analyst)",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/senior-manager-business-data-analytics-pl-at-charles-schwab-4501194426",
+        "title": "Senior Manager, Business Data & Analytics (PL)",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/data-engineer-ii-at-lpl-financial-4503709762",
+        "title": "Data Engineer, II",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/data-engineer-2-at-zelis-4501163739",
+        "title": "Data Engineer 2",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/sr-data-engineer-at-integrichain-4503481044",
+        "title": "Sr Data Engineer",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/software-engineer-at-the-depository-trust-clearing-corporation-dtcc-4496014420",
+        "title": "Software Engineer",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/sr-marketing-data-analyst-remote-at-unitedhealthcare-4504348363",
+        "title": "Sr. Marketing Data Analyst - Remote",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/principal-data-architect-at-versique-executive-professional-interim-recruiting-4502256243",
+        "title": "Principal Data Architect",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/data-engineer-at-deloitte-4503497047",
+        "title": "Data Engineer",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/data-solution-architect-at-vertiv-4488184912",
+        "title": "Data Solution Architect",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/data-engineer-at-deloitte-4503475982",
+        "title": "Data Engineer",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/senior-data-engineer-at-sqa-group-4503762811",
+        "title": "Senior Data Engineer",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/data-architecture-engineering-vice-president-%E2%80%93-clientiq-at-blackrock-4494615065",
+        "title": "Data Architecture & Engineering, Vice President \u2013 ClientIQ",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/data-architect-at-holland-america-line-4503287821",
+        "title": "Data Architect",
+        "date_found": "2026-12-21"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/enterprise-data-warehouse-edw-architect-oi-state-government-solutions-remote-at-optum-4473556137",
+        "title": "Enterprise Data Warehouse (EDW) Architect - OI State Government Solutions - Remote",
+        "date_found": "2026-12-21"
     }
 ]
