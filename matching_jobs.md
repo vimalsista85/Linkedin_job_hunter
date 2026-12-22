@@ -1,4 +1,4 @@
-# Pega Job Search Results (2026-12-21)
+# Pega Job Search Results (2026-12-22)
 
 **Jobs Meeting Criteria:** 30
 
@@ -89,7 +89,7 @@
 > **Analyst Reasoning:** Pega keywords found.
 
 ### 22. [Job Post](https://www.linkedin.com/jobs/view/snowflake-architect-at-vbeyond-corporation-4503256746)
-> **Company:** Not Found | **Location:** united states | **Salary:** $165,000 - $216,562
+> **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
 ### 23. [Job Post](https://www.linkedin.com/jobs/view/data-engineer-5-at-capital-one-4476317040)
