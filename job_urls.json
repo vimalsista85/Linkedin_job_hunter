@@ -1,25 +1,5 @@
 [
     {
-        "url": "https://www.linkedin.com/jobs/view/senior-data-engineer-pl-sql-at-fidelity-investments-4492213094",
-        "title": "Senior Data Engineer - PL/SQL",
-        "date_found": "2026-12-15"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/data-architecture-and-engineering-senior-financial-services-consulting-at-ey-4500313356",
-        "title": "Data Architecture and Engineering - Senior - Financial Services - Consulting",
-        "date_found": "2026-12-15"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/senior-data-engineer-snowflake-remote-nc-tx-az-fl-at-first-citizens-bank-4466648278",
-        "title": "Senior Data Engineer - Snowflake (Remote - NC, TX, AZ, FL)",
-        "date_found": "2026-12-15"
-    },
-    {
-        "url": "https://www.linkedin.com/jobs/view/risk-system-development-tech-lead-business-intelligence-bi-applications-at-freddie-mac-4501401389",
-        "title": "Risk System Development Tech Lead (Business Intelligence (BI) Applications)",
-        "date_found": "2026-12-15"
-    },
-    {
         "url": "https://www.linkedin.com/jobs/view/staff-software-engineer-data-platforms-cost-optimization-at-sofi-4503032646",
         "title": "Staff Software Engineer, Data Platforms - Cost Optimization",
         "date_found": "2026-12-17"
@@ -448,5 +428,25 @@
         "url": "https://www.linkedin.com/jobs/view/enterprise-data-modeler-data-architect-at-steris-4417796066",
         "title": "Enterprise Data Modeler / Data Architect",
         "date_found": "2026-12-22"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/lead-data-engineer-snowflake-at-schoolsfirst-federal-credit-union-4481286061",
+        "title": "Lead Data Engineer - Snowflake",
+        "date_found": "2026-12-23"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/data-architect-at-e-it-4504903043",
+        "title": "Data Architect",
+        "date_found": "2026-12-23"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/manager-program-management-at-fis-4505493550",
+        "title": "Manager, Program Management",
+        "date_found": "2026-12-23"
+    },
+    {
+        "url": "https://www.linkedin.com/jobs/view/staff-data-engineer-at-conga-4504620044",
+        "title": "Staff Data Engineer",
+        "date_found": "2026-12-23"
     }
 ]
