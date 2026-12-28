@@ -1,4 +1,4 @@
-# Pega Job Search Results (2026-12-25)
+# Pega Job Search Results (2026-12-28)
 
 **Jobs Meeting Criteria:** 30
 
